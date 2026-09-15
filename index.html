@@ -435,8 +435,24 @@
   }
 
   .tier-grid{
-    display:grid; grid-template-columns:1fr 1fr 1fr;
-    gap:24px; max-width:1180px; margin:0 auto;
+    display:grid; grid-template-columns:repeat(4, 1fr);
+    gap:20px; max-width:1280px; margin:0 auto;
+  }
+  .tier-price{
+    font-family:var(--font-display); font-weight:300;
+    font-size:26px; letter-spacing:0.02em; margin-top:14px;
+  }
+  .tier-price span{
+    font-family:var(--font-ui); font-size:11px; letter-spacing:var(--track-wide);
+    text-transform:uppercase; color:var(--whisper); margin-left:6px;
+  }
+  .tier-note{
+    max-width:1280px; margin:28px auto 0;
+    font-size:12px; letter-spacing:0.06em; color:var(--whisper);
+    text-align:center;
+  }
+  @media (max-width:1100px){
+    .tier-grid{ grid-template-columns:1fr 1fr; max-width:760px; }
   }
   .tier{
     border:1px solid var(--line); padding:48px 36px;
@@ -453,13 +469,6 @@
     font-size:9px; letter-spacing:var(--track-ultra); color:var(--warm-white);
   }
   .tier-name-wrap{ position:relative; display:inline-flex; align-items:baseline; gap:10px; }
-  .tier-name-wrap::after{
-    content:'TBD';
-    font-family:var(--font-ui); font-size:8px; letter-spacing:var(--track-wide);
-    color:var(--draft); border:1px solid var(--draft);
-    padding:2px 6px; border-radius:2px;
-    align-self:center; line-height:1;
-  }
   .tier-label{ font-size:10px; letter-spacing:var(--track-ultra); text-transform:uppercase; color:var(--whisper); margin-bottom:20px; }
   .tier-name{
     font-family:var(--font-display); font-weight:300;
@@ -490,6 +499,7 @@
   .tier.featured .tier-cta{ border-color:var(--warm-white); }
   @media (max-width:980px){
     .tier-grid{ grid-template-columns:1fr; max-width:520px; }
+    .tier{ min-height:auto; }
   }
 
   .member-access{
@@ -1040,55 +1050,71 @@
       </h2>
     </div>
 
-    <div class="draft-banner reveal">
-      <span class="dot"></span>
-      <span><strong>Placeholder tiers</strong> — names pending.</span>
-      <span class="dot"></span>
-    </div>
-
     <div class="tier-grid">
       <article class="tier reveal">
-        <div class="tier-label">Tier I</div>
+        <div class="tier-label">Membership · I</div>
         <div class="tier-name-wrap">
-          <h3 class="tier-name">Operator</h3>
+          <h3 class="tier-name">Origin</h3>
         </div>
-        <p class="tier-desc" style="margin-top:12px;">For those running the day-to-day execution.</p>
+        <p class="tier-desc" style="margin-top:12px;">The entry point — annual prevention with full access to the club.</p>
         <ul class="tier-list">
-          <li>Clinical assessment</li>
-          <li>Personalized protocol</li>
-          <li>Quantum House access</li>
-          <li>Quantum App</li>
+          <li>Annual diagnostic cycle: full bloodwork, epigenetic biological-age tracking, performance baseline &amp; longevity report</li>
+          <li>Peptide &amp; longevity consultation, once a year</li>
+          <li>Red light therapy &amp; PEMF, weekly</li>
+          <li>Open club access: cold plunge, sauna, breathwork pods, sound healing, nap capsules</li>
+          <li>Unlimited gym &amp; coworking</li>
+          <li>1–2 guests per month</li>
         </ul>
-        <a href="#apply" class="tier-cta">Request details</a>
+        <a href="#apply" class="tier-cta">Apply</a>
       </article>
 
-      <article class="tier featured reveal reveal-1">
-        <div class="tier-label">Tier II — Flagship</div>
+      <article class="tier reveal reveal-1">
+        <div class="tier-label">Membership · II</div>
         <div class="tier-name-wrap">
-          <h3 class="tier-name">Founder</h3>
+          <h3 class="tier-name">Halo</h3>
         </div>
-        <p class="tier-desc" style="margin-top:12px;">For those carrying systemic decision load.</p>
+        <p class="tier-desc" style="margin-top:12px;">For those living under sustained pressure — active recovery and executive coaching.</p>
         <ul class="tier-list">
-          <li>Everything in Operator</li>
-          <li>Priority clinical access</li>
-          <li>Founder rooms &amp; private dining</li>
-          <li>Dedicated concierge clinician</li>
-          <li>Founding recognition</li>
+          <li>Quarterly bloodwork; longevity report &amp; peptide consultation three times a year</li>
+          <li>Neurofeedback &amp; HRV monitoring, monthly</li>
+          <li>Trauma-informed executive coaching, monthly · burn-out protocols</li>
+          <li>Somatic therapy &amp; nervous system reset, twice a year</li>
+          <li>Mastermind Dinners &amp; Investor Office Hours</li>
+          <li>4 guests per month · preferred pricing on Quantum retreats</li>
+        </ul>
+        <a href="#apply" class="tier-cta">Apply</a>
+      </article>
+
+      <article class="tier featured reveal reveal-2">
+        <div class="tier-label">Membership · III — Flagship</div>
+        <div class="tier-name-wrap">
+          <h3 class="tier-name">Paragon</h3>
+        </div>
+        <p class="tier-desc" style="margin-top:12px;">The highest tier — a living longevity protocol, not a membership.</p>
+        <ul class="tier-list">
+          <li>Everything in Halo, at full depth: monthly longevity report &amp; peptide consultation, quarterly performance mapping</li>
+          <li>Deep genetic analysis for prevention · advanced diagnostics on demand</li>
+          <li>Dedicated concierge clinician with monthly follow-up</li>
+          <li>Personalized, continuously adjusted longevity protocol</li>
+          <li>Red light &amp; PEMF twice weekly · founders couple therapy &amp; crisis support</li>
+          <li>Private chef &amp; investor dinners, first priority · 3 guests per day</li>
         </ul>
         <a href="#apply" class="tier-cta">Apply to join</a>
       </article>
 
       <article class="tier reveal reveal-2">
-        <div class="tier-label">Tier III</div>
+        <div class="tier-label">International</div>
         <div class="tier-name-wrap">
-          <h3 class="tier-name">Investor</h3>
+          <h3 class="tier-name">Global Nova</h3>
         </div>
-        <p class="tier-desc" style="margin-top:12px;">For those shaping the long arc.</p>
+        <p class="tier-desc" style="margin-top:12px;">Everything in Paragon, concentrated into four quarterly visits to the house.</p>
         <ul class="tier-list">
-          <li>Everything in Founder</li>
-          <li>Equity participation</li>
-          <li>Advisory proximity</li>
-          <li>Partnership priority</li>
+          <li>Full diagnostic cycle on every visit: bloodwork, performance mapping, longevity report, peptide consultation</li>
+          <li>Daily red light &amp; PEMF sessions during each stay</li>
+          <li>Somatic therapy, executive coaching &amp; crisis support during stays</li>
+          <li>Open access to the house while in Mexico City</li>
+          <li>Travel concierge: flights, airport transfers &amp; hotel coordination</li>
+          <li>Private chef &amp; investor dinners, first priority</li>
         </ul>
         <a href="#apply" class="tier-cta">Private inquiry</a>
       </article>
@@ -1164,18 +1190,18 @@
 
     <div class="moment-card reveal">
       <div class="moment-meta">
-        <span class="moment-tag">First edition</span>
+        <span class="moment-tag">Fifth edition</span>
         <span class="moment-sep"></span>
-        <span class="moment-date">28 – 31 May 2026</span>
+        <span class="moment-date">19 – 22 November 2026</span>
         <span class="moment-sep"></span>
-        <span class="moment-place">Cuernavaca, Mexico</span>
+        <span class="moment-place">Querétaro, Mexico</span>
       </div>
 
       <h3 class="moment-title">Quantum Retreat</h3>
       <p class="moment-tagline">A quantum leap into your next self.</p>
 
       <p class="moment-body">
-        A four-day closed experience for founders, operators and decision-makers navigating complex transitions. The first public expression of the method.
+        A four-day closed experience for founders, operators and decision-makers navigating complex transitions, hosted at a private vineyard in Querétaro.
       </p>
 
       <div class="moment-cta-row">
